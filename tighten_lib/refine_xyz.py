@@ -227,7 +227,7 @@ def main() -> int:
     if args.resymmetrize:
         import importlib.util
         spec = importlib.util.spec_from_file_location(
-            "sm", "/Users/diliu/Documents/Claude_tmp/symmetrize_mirror.py")
+            "sm", Path(__file__).resolve().parent / "symmetrize_mirror.py")
         sm = importlib.util.module_from_spec(spec)
         sys.argv = ["sm"]
         spec.loader.exec_module(sm)
