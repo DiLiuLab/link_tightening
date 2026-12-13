@@ -1,7 +1,6 @@
 __pycache__/
 *.pyc
 .DS_Store
-previous/
 
 # tsnnls writes these into the working directory on some runs
 A.dat
@@ -9,3 +8,7 @@ A.mat
 A.sparse
 b.dat
 b.mat
+ATA.mat
+x.mat
+tsnnlsA.sparse
+tsnnlsb.mat
