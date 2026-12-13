@@ -300,6 +300,9 @@ binary then runs as a no-op: no output, exit 0, nothing to tell you. The build
 script does this.
 
 STATUS
-Nothing is committed. ridgerunner_patches/ and symmetrize_link_xyz.py are
-untracked; tighten_link_xyz.py is modified.
+Everything above is committed in this repository: the --symmetry-axis and
+--symmetry-ref pass-through in tighten_link_xyz.py in 658f13d, then
+ridgerunner_patches/ and symmetrize_link_xyz.py in f531175. They were made in
+DiLiuLab/brunnian_scripts (33452c5 and 90de6d5 there) and moved here with
+their history on 2026-12-12.
 ```
