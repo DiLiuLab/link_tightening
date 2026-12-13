@@ -701,8 +701,9 @@ def symmetrize_run(args: argparse.Namespace, say=print) -> int:
             if all(v == 0 for v in after_lk.values()):
                 say("  NOTE: every pairwise linking number is zero, so this check is")
                 say("  vacuous -- it cannot see a Brunnian change. That is the normal")
-                say("  case for the links this repo screens. Re-identify the result")
-                say("  with determine_brunnian_borromean.py before trusting it.")
+                say("  case for the Brunnian links DiLiuLab/brunnian_scripts screens.")
+                say("  Re-identify the result with that repository's")
+                say("  determine_brunnian_borromean.py before trusting it.")
 
         out = args.output or args.input.with_name(args.input.stem + "_sym.xyz")
         write_xyz(out, out_components, args.decimals)
